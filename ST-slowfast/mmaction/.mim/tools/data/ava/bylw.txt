@@ -1,0 +1,11 @@
+1: stand
+2: walk
+3: usephone
+4: bend
+5: climb
+6: hold/carry
+7: kneel
+8: lift
+9: span
+10: run/jog
+11: falldown
